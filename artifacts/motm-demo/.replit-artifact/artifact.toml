@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "MOTM Technologies"
+version = "1.0.0"
+id = "artifacts/motm-demo"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22901
+
+[services.development]
+run = "pnpm --filter @workspace/motm-demo run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/motm-demo", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/motm-demo/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22901"
+BASE_PATH = "/"

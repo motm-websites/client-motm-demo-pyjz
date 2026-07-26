@@ -1,0 +1,119 @@
+[
+  {
+    "id": "hero-poster",
+    "prompt": "Moody editorial photograph of an industrial operations center at dusk — a panoramic floor with rows of workstations, engineers in hard hats reviewing large format technical drawings under cool overhead lighting, dark steel-and-glass architecture, cyan-tinted ambient light from monitor arrays, heavy industrial equipment silhouetted in the background, cinematic depth of field, 4K photographic quality. NO text, NO logos, NO watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "section": "hero",
+    "path": "public/images/hero-poster.png"
+  },
+  {
+    "id": "service-lead-gen",
+    "prompt": "Close-up editorial photograph of a sales intelligence dashboard on a large monitor in a dimly lit B2B operations room — data charts, pipeline graphs, and prospect tracking visualizations glowing on screens, an engineer's hands at a mechanical keyboard, industrial office environment with dark walls and focused task lighting. NO text, NO logos, NO watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 600,
+    "section": "services",
+    "path": "public/images/service-lead-gen.png"
+  },
+  {
+    "id": "service-sales-outsourcing",
+    "prompt": "Editorial photograph of a professional B2B sales team meeting in a modern industrial business center — engineers and business professionals around a conference table with laptops, technical product samples on the table, dark interior with large glass windows overlooking a manufacturing facility, focused collaborative atmosphere, cool natural light. NO text, NO logos, NO watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 600,
+    "section": "services",
+    "path": "public/images/service-sales-outsourcing.png"
+  },
+  {
+    "id": "service-abm",
+    "prompt": "Overhead editorial photograph of a large format ABM target account planning session — a physical whiteboard covered with organizational charts, sticky notes, and account maps, B2B strategists pointing at specific company targets, industrial office environment, directional spotlighting, photorealistic, documentary style. NO text, NO logos, NO watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 600,
+    "section": "services",
+    "path": "public/images/service-abm.png"
+  },
+  {
+    "id": "service-omnichannel",
+    "prompt": "Editorial photograph of a B2B outreach command center — multiple screens showing email campaigns, LinkedIn outreach queues, and call tracking systems, a professional sales operations team in focused work mode, dark industrial-modern office interior, cool blue ambient lighting from monitors, cinematic composition. NO text, NO logos, NO watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 600,
+    "section": "services",
+    "path": "public/images/service-omnichannel.png"
+  },
+  {
+    "id": "service-pipeline",
+    "prompt": "Editorial photograph of an industrial sales pipeline review session — a large digital display showing pipeline stages and deal progression charts, two senior business professionals analyzing the data, engineering company office with technical drawings and product models visible, professional B2B environment, dramatic task lighting. NO text, NO logos, NO watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 800,
+    "height": 600,
+    "section": "services",
+    "path": "public/images/service-pipeline.png"
+  },
+  {
+    "id": "proof-epc",
+    "prompt": "Documentary editorial photograph of a large-scale EPC engineering project site — infrastructure construction in progress, project engineers with hard hats reviewing technical blueprints at a site office trailer, cranes and structural steel in background, golden hour industrial lighting, photojournalistic style. NO text, NO logos, NO watermarks anywhere in the frame.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "proof",
+    "path": "public/images/proof-epc.png"
+  },
+  {
+    "id": "proof-precision",
+    "prompt": "Macro editorial photograph inside a precision component manufacturing facility — CNC machining centers producing high-tolerance metal components, sparks from precision grinding, quality engineers measuring parts with calipers and gauges, clean room industrial environment, blue-tinted focused lighting, 4K detail. NO text, NO logos, NO watermarks anywhere in the frame.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "proof",
+    "path": "public/images/proof-precision.png"
+  },
+  {
+    "id": "proof-automation",
+    "prompt": "Editorial photograph of a premium industrial automation system in operation — robotic arms assembling precision components on a modern production line, engineers monitoring control panels, clean factory floor with automated guided vehicles, high-contrast industrial lighting, professional photographic quality. NO text, NO logos, NO watermarks anywhere in the frame.",
+    "aspect": "4:3",
+    "width": 800,
+    "height": 600,
+    "section": "proof",
+    "path": "public/images/proof-automation.png"
+  },
+  {
+    "id": "insight-1",
+    "prompt": "Editorial photograph of a B2B sales funnel analysis session — a professional marketing strategist reviewing lead generation performance data on a large monitor in a modern industrial business office, annotated printouts spread across a desk, focused professional environment, cool overhead lighting. NO text, NO logos, NO watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 600,
+    "height": 400,
+    "section": "insights",
+    "path": "public/images/insight-1.png"
+  },
+  {
+    "id": "insight-2",
+    "prompt": "Editorial photograph of a B2B account-based marketing strategy workshop — a whiteboard with target account maps and decision-maker hierarchy diagrams, two business development professionals in a focused planning session in a modern office, industrial products visible on shelves in the background, professional documentary photography. NO text, NO logos, NO watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 600,
+    "height": 400,
+    "section": "insights",
+    "path": "public/images/insight-2.png"
+  },
+  {
+    "id": "insight-3",
+    "prompt": "Editorial photograph of a long-cycle B2B sales team review meeting — engineering sales professionals around a table with product technical specifications, pipeline tracking charts visible on a shared screen, conference room in an engineering company office, professional collaborative atmosphere, warm task lighting against a dark industrial interior. NO text, NO logos, NO watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 600,
+    "height": 400,
+    "section": "insights",
+    "path": "public/images/insight-3.png"
+  },
+  {
+    "id": "og-image",
+    "prompt": "Professional editorial photograph for B2B lead generation company social media — wide angle shot of a modern industrial business operations room, engineers and sales professionals working at workstations with multiple monitors showing pipeline dashboards, dark sophisticated interior with cyan accent lighting, cinematic atmosphere, high production quality. NO text, NO logos, NO watermarks anywhere in the frame.",
+    "aspect": "16:9",
+    "width": 1200,
+    "height": 630,
+    "section": "og",
+    "path": "public/images/og-image.png"
+  }
+]
